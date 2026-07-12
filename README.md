@@ -41,5 +41,5 @@ I enjoy solving engineering problems through simulation, optimization, and progr
 
 ## Connect with Me
 
-- LinkedIn: *https://www.linkedin.com/in/karthik-natarajan-1808102b3/*
+- LinkedIn: *linkedin.com/in/karthik-natarajan-1808102b3/*
 - Email: *karthik072000@gmail.com*
