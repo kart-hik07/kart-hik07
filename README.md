@@ -24,10 +24,8 @@ My work focuses on solving engineering problems through simulation, numerical mo
 ### Areas of Interest
 - Computational Fluid Dynamics (CFD)
 - Finite Element Analysis (FEA)
-- Numerical Methods
+- Python Programming
 - Engineering Automation
-- Scientific Computing
-- Robotics & Kinematics
 
 ---
 
