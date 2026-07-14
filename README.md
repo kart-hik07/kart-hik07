@@ -1,6 +1,6 @@
 # Hi, I'm Karthik Natarajan 👋
 
-M.Tech Aerospace Engineer with experience in Computational Fluid Dynamics (CFD), Finite Element Analysis (FEA), numerical methods, and engineering software development using Python.
+M.tech Aerospace Engineer with experience in Computational Fluid Dynamics (CFD), Finite Element Analysis (FEA), numerical methods, and engineering software development using Python.
 
 My work focuses on solving engineering problems through simulation, numerical modelling, and programming. This GitHub showcases projects in computational aerodynamics, structural analysis, robotics, and scientific computing, along with the engineering tools and methods used to develop them.
 
